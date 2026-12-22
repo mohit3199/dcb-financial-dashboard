@@ -113,7 +113,7 @@ Use one theme (**View → Themes**, e.g. "Executive") and a 1280×720 canvas.
 - Card: Gross Margin %.
 
 **Page 4: Fraud Impact**
-- Line: Fraud Loss % by month, legend = `operator_name`. The mid-2026 wave on Nigeria Operator B should stand out.
+- Line: Fraud Loss % by month, legend = `operator_name`. The Feb–May 2026 wave on Nigeria Operator B should stand out.
 - Bar: Fraud Loss by operator.
 - Scatter: X = Refund Rate, Y = Fraud Loss %, details = `operator_name`, size = Gross Billing.
 - Text box with the insight, e.g. "One operator's fraud rate rose about 6x for roughly 3 months, costing $X in losses."
