@@ -1,0 +1,7 @@
+operator_id,operator_name,country,region,operator_share_pct
+OP_GH1,Ghana Operator A,Ghana,West Africa,0.45
+OP_NG1,Nigeria Operator A,Nigeria,West Africa,0.5
+OP_NG2,Nigeria Operator B,Nigeria,West Africa,0.55
+OP_KE1,Kenya Operator A,Kenya,East Africa,0.4
+OP_PL1,Poland Operator A,Poland,Europe,0.35
+OP_LA1,LatAm Operator A,Brazil,Latin America,0.45

@@ -1,0 +1,193 @@
+month_start,cost_centre,category,opex_usd
+2025-01-01,Operations,People,45288.05
+2025-01-01,Tech & Data,People,57991.97
+2025-01-01,Sales,People,31198.99
+2025-01-01,Cloud Hosting,Infrastructure,17212.39
+2025-01-01,Software Licences,Infrastructure,6469.34
+2025-01-01,Marketing,Growth,16137.33
+2025-01-01,Office & Admin,G&A,8709.11
+2025-01-01,Legal & Compliance,G&A,5197.37
+2025-02-01,Operations,People,43614.81
+2025-02-01,Tech & Data,People,58694.36
+2025-02-01,Sales,People,30049.35
+2025-02-01,Cloud Hosting,Infrastructure,17495.18
+2025-02-01,Software Licences,Infrastructure,6057.64
+2025-02-01,Marketing,Growth,16063.59
+2025-02-01,Office & Admin,G&A,8761.71
+2025-02-01,Legal & Compliance,G&A,5013.32
+2025-03-01,Operations,People,48952.87
+2025-03-01,Tech & Data,People,59018.84
+2025-03-01,Sales,People,30235.19
+2025-03-01,Cloud Hosting,Infrastructure,17649.64
+2025-03-01,Software Licences,Infrastructure,6025.01
+2025-03-01,Marketing,Growth,14158.11
+2025-03-01,Office & Admin,G&A,8716.94
+2025-03-01,Legal & Compliance,G&A,5066.85
+2025-04-01,Operations,People,44497.13
+2025-04-01,Tech & Data,People,59521.45
+2025-04-01,Sales,People,29945.37
+2025-04-01,Cloud Hosting,Infrastructure,18364.49
+2025-04-01,Software Licences,Infrastructure,6206.37
+2025-04-01,Marketing,Growth,14752.72
+2025-04-01,Office & Admin,G&A,9348.68
+2025-04-01,Legal & Compliance,G&A,5177.51
+2025-05-01,Operations,People,45481.06
+2025-05-01,Tech & Data,People,61782.56
+2025-05-01,Sales,People,30841.09
+2025-05-01,Cloud Hosting,Infrastructure,19119.21
+2025-05-01,Software Licences,Infrastructure,6068.62
+2025-05-01,Marketing,Growth,16578.72
+2025-05-01,Office & Admin,G&A,9328.28
+2025-05-01,Legal & Compliance,G&A,4945.59
+2025-06-01,Operations,People,41709.51
+2025-06-01,Tech & Data,People,58144.67
+2025-06-01,Sales,People,29116.82
+2025-06-01,Cloud Hosting,Infrastructure,17730.6
+2025-06-01,Software Licences,Infrastructure,6505.57
+2025-06-01,Marketing,Growth,15242.49
+2025-06-01,Office & Admin,G&A,9110.39
+2025-06-01,Legal & Compliance,G&A,5032.56
+2025-07-01,Operations,People,43253.29
+2025-07-01,Tech & Data,People,63530.82
+2025-07-01,Sales,People,28791.86
+2025-07-01,Cloud Hosting,Infrastructure,19581.29
+2025-07-01,Software Licences,Infrastructure,6117.21
+2025-07-01,Marketing,Growth,17855.46
+2025-07-01,Office & Admin,G&A,10215.78
+2025-07-01,Legal & Compliance,G&A,5116.0
+2025-08-01,Operations,People,43250.81
+2025-08-01,Tech & Data,People,65589.37
+2025-08-01,Sales,People,32256.11
+2025-08-01,Cloud Hosting,Infrastructure,20736.78
+2025-08-01,Software Licences,Infrastructure,6748.37
+2025-08-01,Marketing,Growth,15225.23
+2025-08-01,Office & Admin,G&A,10076.76
+2025-08-01,Legal & Compliance,G&A,5752.9
+2025-09-01,Operations,People,44572.11
+2025-09-01,Tech & Data,People,62116.21
+2025-09-01,Sales,People,30802.05
+2025-09-01,Cloud Hosting,Infrastructure,20489.34
+2025-09-01,Software Licences,Infrastructure,6432.84
+2025-09-01,Marketing,Growth,15738.94
+2025-09-01,Office & Admin,G&A,9942.21
+2025-09-01,Legal & Compliance,G&A,5390.21
+2025-10-01,Operations,People,46427.55
+2025-10-01,Tech & Data,People,61079.79
+2025-10-01,Sales,People,33617.4
+2025-10-01,Cloud Hosting,Infrastructure,19312.27
+2025-10-01,Software Licences,Infrastructure,6598.38
+2025-10-01,Marketing,Growth,16114.68
+2025-10-01,Office & Admin,G&A,10068.03
+2025-10-01,Legal & Compliance,G&A,5568.34
+2025-11-01,Operations,People,46149.32
+2025-11-01,Tech & Data,People,58772.82
+2025-11-01,Sales,People,33074.26
+2025-11-01,Cloud Hosting,Infrastructure,20632.41
+2025-11-01,Software Licences,Infrastructure,6754.11
+2025-11-01,Marketing,Growth,16994.17
+2025-11-01,Office & Admin,G&A,8512.3
+2025-11-01,Legal & Compliance,G&A,5790.81
+2025-12-01,Operations,People,51044.45
+2025-12-01,Tech & Data,People,66800.45
+2025-12-01,Sales,People,33853.36
+2025-12-01,Cloud Hosting,Infrastructure,20221.03
+2025-12-01,Software Licences,Infrastructure,6314.79
+2025-12-01,Marketing,Growth,18050.15
+2025-12-01,Office & Admin,G&A,9938.42
+2025-12-01,Legal & Compliance,G&A,6028.65
+2026-01-01,Operations,People,47533.03
+2026-01-01,Tech & Data,People,62009.88
+2026-01-01,Sales,People,34654.48
+2026-01-01,Cloud Hosting,Infrastructure,19573.57
+2026-01-01,Software Licences,Infrastructure,6611.98
+2026-01-01,Marketing,Growth,17399.4
+2026-01-01,Office & Admin,G&A,10170.36
+2026-01-01,Legal & Compliance,G&A,5409.53
+2026-02-01,Operations,People,47328.63
+2026-02-01,Tech & Data,People,63460.15
+2026-02-01,Sales,People,32709.39
+2026-02-01,Cloud Hosting,Infrastructure,21177.08
+2026-02-01,Software Licences,Infrastructure,6756.22
+2026-02-01,Marketing,Growth,17396.22
+2026-02-01,Office & Admin,G&A,10179.6
+2026-02-01,Legal & Compliance,G&A,5249.64
+2026-03-01,Operations,People,49394.82
+2026-03-01,Tech & Data,People,67532.19
+2026-03-01,Sales,People,33476.89
+2026-03-01,Cloud Hosting,Infrastructure,19307.66
+2026-03-01,Software Licences,Infrastructure,6682.53
+2026-03-01,Marketing,Growth,16923.32
+2026-03-01,Office & Admin,G&A,9865.54
+2026-03-01,Legal & Compliance,G&A,5577.55
+2026-04-01,Operations,People,49295.01
+2026-04-01,Tech & Data,People,65264.14
+2026-04-01,Sales,People,33071.25
+2026-04-01,Cloud Hosting,Infrastructure,24118.5
+2026-04-01,Software Licences,Infrastructure,6992.59
+2026-04-01,Marketing,Growth,16673.97
+2026-04-01,Office & Admin,G&A,10412.3
+2026-04-01,Legal & Compliance,G&A,4996.33
+2026-05-01,Operations,People,43611.03
+2026-05-01,Tech & Data,People,68344.25
+2026-05-01,Sales,People,34204.78
+2026-05-01,Cloud Hosting,Infrastructure,22383.99
+2026-05-01,Software Licences,Infrastructure,6782.11
+2026-05-01,Marketing,Growth,18404.61
+2026-05-01,Office & Admin,G&A,11194.48
+2026-05-01,Legal & Compliance,G&A,5545.46
+2026-06-01,Operations,People,50272.11
+2026-06-01,Tech & Data,People,70713.23
+2026-06-01,Sales,People,31167.48
+2026-06-01,Cloud Hosting,Infrastructure,23244.68
+2026-06-01,Software Licences,Infrastructure,6692.99
+2026-06-01,Marketing,Growth,15513.2
+2026-06-01,Office & Admin,G&A,10631.29
+2026-06-01,Legal & Compliance,G&A,6157.16
+2026-07-01,Operations,People,53880.5
+2026-07-01,Tech & Data,People,67364.78
+2026-07-01,Sales,People,36418.69
+2026-07-01,Cloud Hosting,Infrastructure,23732.48
+2026-07-01,Software Licences,Infrastructure,7029.54
+2026-07-01,Marketing,Growth,16574.48
+2026-07-01,Office & Admin,G&A,9587.97
+2026-07-01,Legal & Compliance,G&A,5965.83
+2026-08-01,Operations,People,46817.72
+2026-08-01,Tech & Data,People,64272.62
+2026-08-01,Sales,People,35951.61
+2026-08-01,Cloud Hosting,Infrastructure,23943.34
+2026-08-01,Software Licences,Infrastructure,7076.2
+2026-08-01,Marketing,Growth,18717.56
+2026-08-01,Office & Admin,G&A,10922.54
+2026-08-01,Legal & Compliance,G&A,5313.46
+2026-09-01,Operations,People,48868.59
+2026-09-01,Tech & Data,People,69823.09
+2026-09-01,Sales,People,37565.36
+2026-09-01,Cloud Hosting,Infrastructure,21828.22
+2026-09-01,Software Licences,Infrastructure,7145.48
+2026-09-01,Marketing,Growth,16200.34
+2026-09-01,Office & Admin,G&A,10870.67
+2026-09-01,Legal & Compliance,G&A,5941.19
+2026-10-01,Operations,People,52665.39
+2026-10-01,Tech & Data,People,69608.4
+2026-10-01,Sales,People,35870.65
+2026-10-01,Cloud Hosting,Infrastructure,23989.01
+2026-10-01,Software Licences,Infrastructure,7147.04
+2026-10-01,Marketing,Growth,17561.62
+2026-10-01,Office & Admin,G&A,12124.91
+2026-10-01,Legal & Compliance,G&A,6093.82
+2026-11-01,Operations,People,51541.49
+2026-11-01,Tech & Data,People,70438.74
+2026-11-01,Sales,People,36815.04
+2026-11-01,Cloud Hosting,Infrastructure,22602.56
+2026-11-01,Software Licences,Infrastructure,7392.07
+2026-11-01,Marketing,Growth,18158.95
+2026-11-01,Office & Admin,G&A,11396.08
+2026-11-01,Legal & Compliance,G&A,6153.0
+2026-12-01,Operations,People,50074.15
+2026-12-01,Tech & Data,People,67775.6
+2026-12-01,Sales,People,33044.82
+2026-12-01,Cloud Hosting,Infrastructure,24761.37
+2026-12-01,Software Licences,Infrastructure,7188.12
+2026-12-01,Marketing,Growth,18137.24
+2026-12-01,Office & Admin,G&A,11289.78
+2026-12-01,Legal & Compliance,G&A,6269.05
